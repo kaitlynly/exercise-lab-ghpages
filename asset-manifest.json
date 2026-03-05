@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/exercise-lab-ghpages/static/css/main.e6c13ad2.css",
+    "main.js": "/exercise-lab-ghpages/static/js/main.deeab918.js",
+    "static/js/453.d8a9bc16.chunk.js": "/exercise-lab-ghpages/static/js/453.d8a9bc16.chunk.js",
+    "index.html": "/exercise-lab-ghpages/index.html",
+    "main.e6c13ad2.css.map": "/exercise-lab-ghpages/static/css/main.e6c13ad2.css.map",
+    "main.deeab918.js.map": "/exercise-lab-ghpages/static/js/main.deeab918.js.map",
+    "453.d8a9bc16.chunk.js.map": "/exercise-lab-ghpages/static/js/453.d8a9bc16.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.deeab918.js"
+  ]
+}
